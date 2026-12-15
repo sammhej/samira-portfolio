@@ -187,6 +187,13 @@
 .legacy-report-link{grid-column:1;justify-self:start;margin-top:-8px;margin-bottom:4px}
 .velopark-copy .project-report-link{margin-top:14px}
 @media(max-width:680px){.legacy-report-link{grid-column:1}}
+
+/* Oral presentations feature */
+#projects .presentation-project{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(300px,.85fr);gap:28px;align-items:center;padding:28px;border-radius:26px;background:#eee5f5;box-shadow:0 12px 30px rgba(41,38,50,.08);overflow:hidden}
+.presentation-video{display:block;width:100%;max-height:520px;object-fit:contain;object-position:center;border-radius:18px;background:#17151c;box-shadow:0 10px 26px rgba(33,27,38,.16)}
+.presentation-copy h3{margin-bottom:12px}
+.presentation-copy p{margin:0;max-width:48ch}
+@media(max-width:760px){#projects .presentation-project{grid-template-columns:1fr;padding:20px;gap:20px}.presentation-video{max-height:440px}}
 </style><!-- codex-legacy-media-fix:start -->
 <style>
   /* Keep the report link on its own row so it cannot displace the media. */
@@ -403,6 +410,16 @@
   <div class="hydraulics-reports" aria-label="Hydraulics project reports">
     <a class="hydraulics-report-link" href="assets/asset-061.pdf" download="Water Supply Design.pdf"><span>PDF report</span><strong>Water Supply Design</strong><small>Download PDF</small></a>
     <a class="hydraulics-report-link" href="assets/asset-062.pdf" download="Urban Drainage Design.pdf"><span>PDF report</span><strong>Urban Drainage Design</strong><small>Download PDF</small></a>
+  </div>
+</article>
+<article class="presentation-project">
+  <video class="presentation-video" controls playsinline preload="metadata" aria-label="Oral presentation video">
+    <source src="assets/asset-085.mp4" type="video/mp4">
+    Your browser does not support embedded video.
+  </video>
+  <div class="presentation-copy">
+    <h3>Oral Presentations</h3>
+    <p>I genuinely enjoy presenting my work and sharing knowledge with others. Turning detailed technical material into a clear, concise and engaging presentation is something that excites me, and I consider public speaking one of my strongest skills.</p>
   </div>
 </article>
 </div></section>
