@@ -146,6 +146,17 @@
 @media(max-width:760px){.award-card{grid-template-columns:1fr;padding:20px;gap:18px}.award-card img{height:300px}}
 @media(max-width:480px){.award-card img{height:auto;max-height:420px}}
 
+/* ICE Emerging Engineers Award slideshow */
+.emerging-award-media{min-width:0}
+.emerging-award-slideshow{position:relative;width:100%;height:340px;overflow:hidden;border-radius:16px 16px 0 0;background:#fff;border:1px solid rgba(41,38,50,.12);box-shadow:0 8px 20px rgba(41,38,50,.09)}
+.emerging-award-slideshow img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center;background:#fff;border:0;border-radius:0;box-shadow:none;opacity:0;transition:opacity .35s ease}
+.emerging-award-slideshow img.active{opacity:1;z-index:2}
+.emerging-award-controls{display:flex;justify-content:center;gap:10px;padding:12px;border-radius:0 0 16px 16px;background:#25212a}
+.emerging-award-controls button{min-height:42px;padding:0 13px;border:1px solid rgba(255,255,255,.72);background:#eee7f5;color:#292632;font:700 .74rem/1 ui-monospace,Consolas,monospace;text-transform:uppercase;cursor:pointer}
+.emerging-award-controls button[data-emerging-award-toggle]{background:#e7eee3}
+@media(max-width:760px){.emerging-award-slideshow{height:300px}}
+@media(max-width:480px){.emerging-award-slideshow{height:260px}}
+
 /* Concrete competition award slideshow */
 .concrete-award-media{min-width:0}
 .concrete-award-slideshow{position:relative;width:100%;height:340px;overflow:hidden;border-radius:16px 16px 0 0;background:#fff;border:1px solid rgba(41,38,50,.12);box-shadow:0 8px 20px rgba(41,38,50,.09)}
@@ -426,7 +437,13 @@
   </article>
   <article class="award-card emerging-award">
     <div class="award-copy"><p class="award-year">2025</p><h3>ICE Emerging Engineers Award</h3><p>First Place and Regional Winner, ICE East Midlands, for research on sustainable lignin-modified bitumen.</p><a href="assets/asset-074.pdf" download="ICE Emerging Engineers Award 2025.pdf">Download certificate (PDF)</a></div>
-    <img src="assets/asset-075.png" alt="ICE East Midlands Emerging Engineers Award 2025 certificate" loading="lazy">
+    <div class="emerging-award-media">
+      <div class="emerging-award-slideshow" role="region" aria-label="ICE Emerging Engineers Award slideshow">
+        <img class="active" src="assets/asset-075.png" alt="ICE East Midlands Emerging Engineers Award 2025 certificate" loading="lazy">
+        <img src="assets/asset-084.png" alt="Samira receiving the ICE East Midlands Emerging Engineers Award" loading="lazy">
+      </div>
+      <div class="emerging-award-controls"><button type="button" data-emerging-award-step="-1">Previous</button><button type="button" data-emerging-award-toggle>Pause</button><button type="button" data-emerging-award-step="1">Next</button></div>
+    </div>
   </article>
 </div></section>
 <section id="volunteering"><h2>Volunteering</h2><div class="grid"><article class="ice-skating-feature">
@@ -665,6 +682,36 @@ if (structuralConcreteSlideshow) {
     button.addEventListener('click', () => {
       setStructuralConcretePlaying(false);
       showStructuralConcretePhoto(structuralConcreteCurrent + Number(button.dataset.structuralConcreteStep));
+    });
+  });
+}
+
+const emergingAwardSlideshow = document.querySelector('.emerging-award-slideshow');
+if (emergingAwardSlideshow) {
+  const emergingAwardPhotos = [...emergingAwardSlideshow.querySelectorAll('img')];
+  const emergingAwardControls = emergingAwardSlideshow.parentElement.querySelector('.emerging-award-controls');
+  const emergingAwardToggle = emergingAwardControls.querySelector('[data-emerging-award-toggle]');
+  let emergingAwardCurrent = 0;
+  let emergingAwardTimer;
+  const showEmergingAwardPhoto = index => {
+    emergingAwardCurrent = (index + emergingAwardPhotos.length) % emergingAwardPhotos.length;
+    emergingAwardPhotos.forEach((photo, position) => {
+      photo.classList.toggle('active', position === emergingAwardCurrent);
+      photo.setAttribute('aria-hidden', position === emergingAwardCurrent ? 'false' : 'true');
+    });
+  };
+  const setEmergingAwardPlaying = playing => {
+    clearInterval(emergingAwardTimer);
+    emergingAwardTimer = playing ? setInterval(() => showEmergingAwardPhoto(emergingAwardCurrent + 1), 5000) : undefined;
+    emergingAwardToggle.textContent = playing ? 'Pause' : 'Play';
+  };
+  showEmergingAwardPhoto(0);
+  setEmergingAwardPlaying(!matchMedia('(prefers-reduced-motion: reduce)').matches);
+  emergingAwardToggle.addEventListener('click', () => setEmergingAwardPlaying(emergingAwardTimer === undefined));
+  emergingAwardControls.querySelectorAll('[data-emerging-award-step]').forEach(button => {
+    button.addEventListener('click', () => {
+      setEmergingAwardPlaying(false);
+      showEmergingAwardPhoto(emergingAwardCurrent + Number(button.dataset.emergingAwardStep));
     });
   });
 }
