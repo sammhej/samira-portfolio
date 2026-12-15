@@ -1,0 +1,716 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Samira Hejazi | Civil Engineer</title><meta name="description" content="Samira Hejazi, civil engineer. Experience, engineering projects and materials research.">
+<style>
+:root{color-scheme:light;--ink:#292632;--paper:#faf7f3;--line:#817783;--lav:#e9e1f1;--sage:#e3ebdf;--rose:#f2e0e0}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.65 system-ui,sans-serif}a{color:inherit;text-underline-offset:.24em}a:focus-visible{outline:2px solid #502b71;outline-offset:5px}header,main,footer{width:min(1120px,calc(100% - 48px));margin:auto}nav{display:flex;justify-content:space-around;gap:12px;flex-wrap:wrap;padding:28px 0}nav a{font-size:.875rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;text-decoration:none}nav a:hover{text-decoration:underline}.hero{border:1px solid var(--line);padding:12px;display:grid;grid-template-columns:1.2fr 1fr;min-height:420px}.intro{padding:clamp(22px,5vw,60px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}.intro p{max-width:36ch;margin:14px 0 24px}.intro .links{display:flex;flex-wrap:wrap;gap:20px}.portrait{display:grid;place-items:center;background:linear-gradient(145deg,var(--lav),var(--rose));min-height:240px}.portrait span{font:clamp(4rem,12vw,9rem)/1 Georgia,serif;color:#6b546d}h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.06;margin:0}h1{font-size:clamp(3rem,7vw,6rem);letter-spacing:-.055em}h2{font-size:clamp(2rem,4vw,3.25rem)}h3{font-size:1.1rem;line-height:1.35;margin:0}p{margin:.45rem 0 0}.meta{color:#514859}section:not(.hero){margin-top:56px;padding-top:24px;border-top:1px solid var(--line)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:20px}.three{grid-template-columns:repeat(3,minmax(0,1fr))}article{padding:22px;background:var(--lav)}article:nth-child(2n){background:var(--sage)}article:nth-child(3n){background:var(--rose)}.personal article{min-height:120px}footer{padding:34px 0}@media(max-width:680px){.hero,.grid{grid-template-columns:1fr}header,main,footer{width:calc(100% - 28px)}nav{justify-content:flex-start;column-gap:20px;padding:18px 0}}
+.university-heading{margin-top:1.5rem}.university-gallery{background:transparent;display:grid;align-content:center}.university-photos{aspect-ratio:4/3;display:grid;place-items:center}.university-photos img{width:100%;height:100%;object-fit:contain;min-height:0}.gallery-controls{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;padding:12px}.gallery-controls[hidden],.university-photos [hidden]{display:none}.gallery-controls button{min-height:44px;padding:0 12px;border:2px solid #342b40;background:#e9ddf6;color:#302539;box-shadow:0 4px 0 #342b40,inset 0 2px 0 #fff9;font:700 .875rem/1 ui-monospace,Consolas,monospace;letter-spacing:.035em;text-transform:uppercase;cursor:pointer}
+.gallery-controls button[data-toggle]{background:#dcebdc}
+.gallery-controls button:hover{filter:brightness(1.06)}
+.gallery-controls button:active{transform:translateY(3px);box-shadow:0 1px 0 #342b40}
+.gallery-controls button:focus-visible{outline:2px solid #653889;outline-offset:4px}
+.experience-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
+.experience-grid article{border:1px solid rgba(81,72,89,.16);border-radius:32px;padding:28px;box-shadow:0 12px 30px rgba(41,38,50,.08);overflow:hidden}
+.experience-grid ul{margin:.85rem 0 0;padding-left:1.2rem}
+.experience-grid li+li{margin-top:.45rem}
+.certificate-link{font-weight:700;text-underline-offset:.22em}
+@media(max-width:900px){.experience-grid{grid-template-columns:1fr}}.university-photos{position:relative}.university-photos img{position:absolute;inset:0}.hero{position:relative;isolation:isolate;overflow:hidden;grid-template-columns:1fr;color:#fff;border-color:rgba(255,255,255,.62)}
+.about-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;pointer-events:none;filter:contrast(1.07) saturate(1.08);image-rendering:auto}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(25,21,31,.48),rgba(25,21,31,.18))}
+.hero .intro{position:relative;max-width:44rem}
+.hero .intro a{color:#fff}
+.hero .intro>p{max-width:39ch;text-align:left;hyphens:none;overflow-wrap:normal}
+/* Research section video and laboratory slideshow */
+#research.research-section{margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);padding:36px max(24px,calc((100vw - 1120px)/2)) 46px;border-top:0;color:#17162d;background:#fbf8f4}
+
+.research-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(280px,.9fr);gap:16px;margin-top:22px;align-items:stretch}
+#research .research-card{border:1px solid rgba(40,34,48,.12);color:#17162d;box-shadow:0 14px 36px rgba(38,30,46,.10)}
+#research .research-card:first-of-type{background:#eee7f5}
+#research .research-card:nth-of-type(2){background:#e7eee3}
+#research .research-card .meta{color:#5d5269}
+#research .research-card a{color:#17162d}
+.research-gallery{min-width:0;display:grid;grid-template-rows:1fr auto;background:#f4edf0;border:1px solid rgba(40,34,48,.12);box-shadow:0 14px 36px rgba(38,30,46,.10)}
+.research-photos{position:relative;min-height:460px;overflow:hidden}
+.research-photos img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.research-controls{display:flex;justify-content:center;gap:8px;padding:12px;background:rgba(20,17,23,.56)}
+.research-controls[hidden],.research-photos [hidden]{display:none}
+.research-controls button{min-height:42px;padding:0 10px;border:1px solid rgba(255,255,255,.82);background:rgba(233,225,241,.92);color:#292632;font:700 .78rem/1 ui-monospace,Consolas,monospace;text-transform:uppercase;cursor:pointer}
+.research-controls button[data-research-toggle]{background:rgba(227,235,223,.94)}
+@media(max-width:760px){.research-layout{grid-template-columns:repeat(2,minmax(0,1fr))}.research-gallery{grid-column:1/-1}.research-photos{min-height:520px}}
+@media(max-width:680px){#research.research-section{padding-inline:14px}.research-layout{grid-template-columns:1fr}.research-gallery{grid-column:auto}.research-photos{min-height:440px}}
+
+/* Legacy Stadium video and vertical slideshow */
+#projects .legacy-card{grid-column:1/-1;padding:28px;border-radius:26px;box-shadow:0 12px 30px rgba(41,38,50,.08);display:grid;grid-template-columns:minmax(0,1.7fr) minmax(280px,.8fr);column-gap:18px;align-items:start}
+#projects .legacy-card>h3,#projects .legacy-card>p,#projects .legacy-card>.legacy-description{grid-column:1/-1}
+.legacy-description{margin:8px 0 0;padding-left:1.35rem}
+.legacy-description li+li{margin-top:6px}
+.legacy-video{display:block;width:100%;height:380px;object-fit:cover;object-position:center;border-radius:20px;margin-top:24px;background:#17151c;box-shadow:0 10px 26px rgba(33,27,38,.16)}
+.legacy-slideshow{margin-top:24px;border:1px solid rgba(41,38,50,.14);border-radius:20px;overflow:hidden;background:#25212a;box-shadow:0 10px 26px rgba(33,27,38,.14)}
+.legacy-photo-stage{position:relative;aspect-ratio:16/9;overflow:hidden;background:#fff}
+.legacy-photo-stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:translateY(-58px);transition:opacity .55s ease,transform .7s cubic-bezier(.22,.78,.24,1);pointer-events:none}
+.legacy-photo-stage img:first-child{object-fit:contain}
+.legacy-photo-stage img.active{opacity:1;transform:translateY(0);z-index:2}
+.legacy-controls{display:flex;justify-content:center;gap:10px;padding:13px;background:#25212a}
+.legacy-controls button{min-height:42px;padding:0 13px;border:1px solid rgba(255,255,255,.72);background:#eee7f5;color:#292632;font:700 .78rem/1 ui-monospace,Consolas,monospace;text-transform:uppercase;cursor:pointer}
+.legacy-controls button[data-legacy-toggle]{background:#e7eee3}
+@media(max-width:680px){#projects .legacy-card{padding:20px;grid-template-columns:1fr}.legacy-video{height:230px;border-radius:15px;margin-top:20px}.legacy-slideshow{margin-top:14px}.legacy-photo-stage{aspect-ratio:4/3}.legacy-controls{gap:7px}.legacy-controls button{padding-inline:9px;font-size:.7rem}}
+
+/* Civil & Structural Steel Design compact slideshow */
+.structural-project{overflow:hidden}
+.structural-slideshow{position:relative;width:100%;height:210px;margin-top:16px;border-radius:16px;overflow:hidden;background:#fff;border:1px solid rgba(41,38,50,.13);box-shadow:0 8px 20px rgba(41,38,50,.1)}
+.structural-slideshow img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff;opacity:0;animation:structuralSlide 24s infinite}
+.structural-slideshow img:nth-child(1){animation-delay:0s}
+.structural-slideshow img:nth-child(2){animation-delay:3s}
+.structural-slideshow img:nth-child(3){animation-delay:6s}
+.structural-slideshow img:nth-child(4){animation-delay:9s}
+.structural-slideshow img:nth-child(5){animation-delay:12s}
+.structural-slideshow img:nth-child(6){animation-delay:15s}
+.structural-slideshow img:nth-child(7){animation-delay:18s}
+.structural-slideshow img:nth-child(8){animation-delay:21s}
+@keyframes structuralSlide{0%{opacity:0;transform:translateY(-12px)}3%,11%{opacity:1;transform:translateY(0)}14%,100%{opacity:0;transform:translateY(12px)}}
+@media(max-width:680px){.structural-slideshow{height:190px}}
+@media(prefers-reduced-motion:reduce){.structural-slideshow img{animation:none}.structural-slideshow img:first-child{opacity:1}}
+
+/* Full-width Civil & Structural Steel Design feature */
+#projects .structural-project{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(300px,.75fr);gap:24px;align-items:center;padding:28px;border-radius:26px;box-shadow:0 12px 30px rgba(41,38,50,.08)}
+.structural-copy ul{margin:12px 0 0;padding-left:1.35rem}
+.structural-copy li+li{margin-top:9px}
+#projects .structural-project .structural-slideshow{width:100%;height:280px;margin:0}
+@media(max-width:760px){#projects .structural-project{grid-template-columns:1fr;gap:18px;padding:20px}#projects .structural-project .structural-slideshow{height:220px}}
+
+.structural-controls{grid-column:2;display:flex;justify-content:center;gap:10px;margin-top:-24px;padding:12px;border-radius:0 0 16px 16px;background:#25212a;position:relative;z-index:3}
+.structural-controls button{min-height:42px;padding:0 13px;border:1px solid rgba(255,255,255,.72);background:#eee7f5;color:#292632;font:700 .74rem/1 ui-monospace,Consolas,monospace;text-transform:uppercase;cursor:pointer}
+.structural-controls button[data-structural-toggle]{background:#e7eee3}
+.structural-slideshow.js-controlled img{animation:none;opacity:0;transform:translateY(-12px);transition:opacity .45s ease,transform .55s ease}
+.structural-slideshow.js-controlled img.active{opacity:1;transform:translateY(0);z-index:2}
+@media(max-width:760px){.structural-controls{grid-column:1;margin-top:-18px}.structural-controls button{padding-inline:10px;font-size:.7rem}}
+
+/* East Midlands Velopark feature slideshow */
+#projects .velopark-project{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(300px,.75fr);gap:24px;align-items:center;padding:28px;border-radius:26px;box-shadow:0 12px 30px rgba(41,38,50,.08);background:#eee5f5;overflow:hidden}
+.velopark-copy p{margin-bottom:0}
+.velopark-slideshow{position:relative;width:100%;height:280px;border-radius:16px 16px 0 0;overflow:hidden;background:#fff;border:1px solid rgba(41,38,50,.13);box-shadow:0 8px 20px rgba(41,38,50,.1)}
+.velopark-slideshow img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff;opacity:0;transform:translateY(-12px);transition:opacity .45s ease,transform .55s ease}
+.velopark-slideshow img.active{opacity:1;transform:translateY(0);z-index:2}
+.velopark-controls{grid-column:2;display:flex;justify-content:center;gap:10px;margin-top:-24px;padding:12px;border-radius:0 0 16px 16px;background:#25212a;position:relative;z-index:3}
+.velopark-controls button{min-height:42px;padding:0 13px;border:1px solid rgba(255,255,255,.72);background:#eee7f5;color:#292632;font:700 .74rem/1 ui-monospace,Consolas,monospace;text-transform:uppercase;cursor:pointer}
+.velopark-controls button[data-velopark-toggle]{background:#e7eee3}
+@media(max-width:760px){#projects .velopark-project{grid-template-columns:1fr;gap:18px;padding:20px}.velopark-slideshow{height:220px}.velopark-controls{grid-column:1;margin-top:-18px}.velopark-controls button{padding-inline:10px;font-size:.7rem}}
+
+/* Hydraulics & Water Infrastructure report feature */
+#projects .hydraulics-project{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(300px,.75fr);gap:24px;align-items:center;padding:28px;border-radius:26px;box-shadow:0 12px 30px rgba(41,38,50,.08);background:#e7eee3;overflow:hidden}
+.hydraulics-copy ul{margin:12px 0 0;padding-left:1.35rem}
+.hydraulics-copy li+li{margin-top:9px}
+.hydraulics-reports{display:grid;gap:14px}
+.hydraulics-report-link{display:grid;grid-template-columns:1fr auto;gap:4px 14px;align-items:center;padding:18px 20px;border:1px solid rgba(41,38,50,.16);border-radius:16px;background:#fff;color:#292632;text-decoration:none;box-shadow:0 8px 20px rgba(41,38,50,.08);transition:transform .2s ease,box-shadow .2s ease}
+.hydraulics-report-link:hover,.hydraulics-report-link:focus-visible{transform:translateY(-2px);box-shadow:0 12px 24px rgba(41,38,50,.13)}
+.hydraulics-report-link span{grid-column:1/-1;font:700 .7rem/1.2 ui-monospace,Consolas,monospace;text-transform:uppercase;letter-spacing:.08em;color:#705a70}
+.hydraulics-report-link strong{font-size:1rem;line-height:1.35}
+.hydraulics-report-link small{grid-column:2;grid-row:2;font-weight:700;text-decoration:underline;white-space:nowrap}
+@media(max-width:760px){#projects .hydraulics-project{grid-template-columns:1fr;gap:18px;padding:20px}.hydraulics-report-link{padding:16px}}
+
+/* Volunteering and personal photo features */
+#volunteering .ice-skating-feature,.personal-feature{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(340px,1.1fr);gap:28px;align-items:center;padding:28px;border-radius:26px;box-shadow:0 12px 30px rgba(41,38,50,.08);overflow:hidden}
+#volunteering .ice-skating-feature{background:#eee5f5}
+.personal-features{display:grid;gap:22px}
+.personal-feature{background:#f4e2e2}
+.hobbies-feature{background:#e7eee3}
+.feature-copy p{margin:10px 0 0}
+.feature-gallery{display:grid;gap:10px;min-width:0}
+.feature-gallery img{display:block;width:100%;height:100%;object-fit:cover;border-radius:15px;background:#fff;border:1px solid rgba(41,38,50,.12);box-shadow:0 7px 18px rgba(41,38,50,.09)}
+.ice-gallery,.hobbies-gallery{grid-template-columns:repeat(3,1fr);height:285px}
+.ice-gallery img:first-child,.hobbies-gallery img:last-child{grid-row:1}
+.memorial-gallery{grid-template-columns:repeat(2,1fr);height:350px}
+.memorial-gallery img{object-position:center}
+@media(max-width:820px){#volunteering .ice-skating-feature,.personal-feature{grid-template-columns:1fr;padding:20px;gap:18px}.ice-gallery,.hobbies-gallery{height:230px}.memorial-gallery{height:280px}}
+@media(max-width:520px){.ice-gallery,.hobbies-gallery{grid-template-columns:1fr 1fr;height:auto}.ice-gallery img,.hobbies-gallery img{height:190px}.ice-gallery img:first-child,.hobbies-gallery img:last-child{grid-column:1/-1}.memorial-gallery{grid-template-columns:1fr;height:auto}.memorial-gallery img{height:260px}}
+
+/* Personal galleries below text, uncropped */
+#personal .personal-feature{display:block}
+#personal .personal-feature .feature-copy{max-width:920px}
+#personal .feature-gallery{margin-top:22px}
+#personal .memorial-gallery,#personal .hobbies-gallery{height:360px;grid-template-columns:repeat(2,minmax(0,1fr))}
+#personal .hobbies-gallery{grid-template-columns:repeat(3,minmax(0,1fr))}
+#personal .feature-gallery img{object-fit:contain;object-position:center;background:#fff}
+@media(max-width:820px){#personal .memorial-gallery,#personal .hobbies-gallery{height:300px}}
+@media(max-width:520px){#personal .memorial-gallery,#personal .hobbies-gallery{grid-template-columns:1fr;height:auto}#personal .feature-gallery img{height:auto;max-height:420px}#personal .hobbies-gallery img:last-child{grid-column:auto}}
+
+/* Awards and recognition */
+.awards-list{display:grid;gap:22px}
+.award-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,.72fr);gap:28px;align-items:center;padding:28px;border-radius:26px;background:#eee5f5;box-shadow:0 12px 30px rgba(41,38,50,.08);overflow:hidden}
+.award-card:nth-child(even){background:#e7eee3}
+.award-card:nth-child(3n){background:#f4e2e2}
+.award-card img{display:block;width:100%;height:340px;object-fit:contain;object-position:center;background:#fff;border-radius:16px;border:1px solid rgba(41,38,50,.12);box-shadow:0 8px 20px rgba(41,38,50,.09)}
+.award-year{margin:0 0 6px;font:700 .76rem/1.2 ui-monospace,Consolas,monospace;letter-spacing:.08em;text-transform:uppercase;color:#705a70}
+.award-copy h3{margin-bottom:10px}
+.award-copy p:not(.award-year){margin:0 0 14px}
+.award-copy a{font-weight:700;color:inherit;text-underline-offset:4px}
+.emerging-award{margin-top:12px;border:2px solid rgba(112,90,112,.25)}
+@media(max-width:760px){.award-card{grid-template-columns:1fr;padding:20px;gap:18px}.award-card img{height:300px}}
+@media(max-width:480px){.award-card img{height:auto;max-height:420px}}
+
+/* Concrete competition award slideshow */
+.concrete-award-media{min-width:0}
+.concrete-award-slideshow{position:relative;width:100%;height:340px;overflow:hidden;border-radius:16px 16px 0 0;background:#fff;border:1px solid rgba(41,38,50,.12);box-shadow:0 8px 20px rgba(41,38,50,.09)}
+.concrete-award-slideshow img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center;background:#fff;opacity:0;transition:opacity .35s ease}
+.concrete-award-slideshow img.active{opacity:1;z-index:2}
+.concrete-award-controls{display:flex;justify-content:center;gap:10px;padding:12px;border-radius:0 0 16px 16px;background:#25212a}
+.concrete-award-controls button{min-height:42px;padding:0 13px;border:1px solid rgba(255,255,255,.72);background:#eee7f5;color:#292632;font:700 .74rem/1 ui-monospace,Consolas,monospace;text-transform:uppercase;cursor:pointer}
+.concrete-award-controls button[data-concrete-award-toggle]{background:#e7eee3}
+@media(max-width:760px){.concrete-award-slideshow{height:300px}}
+@media(max-width:480px){.concrete-award-slideshow{height:240px}}
+
+/* Structural Concrete Design feature */
+#projects .structural-concrete-project{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(320px,.85fr);gap:26px;align-items:center;padding:28px;border-radius:26px;background:#f4e2e2;box-shadow:0 12px 30px rgba(41,38,50,.08);overflow:hidden}
+.structural-concrete-copy ul{margin:12px 0 18px;padding-left:1.35rem}
+.structural-concrete-copy li+li{margin-top:9px}
+.project-report-link{display:inline-block;font-weight:700;color:inherit;text-underline-offset:4px}
+.structural-concrete-media{min-width:0}
+.structural-concrete-slideshow{position:relative;width:100%;height:310px;overflow:hidden;border-radius:16px 16px 0 0;background:#fff;border:1px solid rgba(41,38,50,.12);box-shadow:0 8px 20px rgba(41,38,50,.09)}
+.structural-concrete-slideshow img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center;background:#fff;opacity:0;transition:opacity .35s ease}
+.structural-concrete-slideshow img.active{opacity:1;z-index:2}
+.structural-concrete-controls{display:flex;justify-content:center;gap:10px;padding:12px;border-radius:0 0 16px 16px;background:#25212a}
+.structural-concrete-controls button{min-height:42px;padding:0 13px;border:1px solid rgba(255,255,255,.72);background:#eee7f5;color:#292632;font:700 .74rem/1 ui-monospace,Consolas,monospace;text-transform:uppercase;cursor:pointer}
+.structural-concrete-controls button[data-structural-concrete-toggle]{background:#e7eee3}
+@media(max-width:760px){#projects .structural-concrete-project{grid-template-columns:1fr;padding:20px;gap:18px}.structural-concrete-slideshow{height:280px}}
+@media(max-width:480px){.structural-concrete-slideshow{height:230px}}
+
+/* Project report links */
+.legacy-report-link{grid-column:1;justify-self:start;margin-top:-8px;margin-bottom:4px}
+.velopark-copy .project-report-link{margin-top:14px}
+@media(max-width:680px){.legacy-report-link{grid-column:1}}
+</style><!-- codex-legacy-media-fix:start -->
+<style>
+  /* Keep the report link on its own row so it cannot displace the media. */
+  .legacy-card > .legacy-report-link {
+    grid-column: 1 / -1 !important;
+    justify-self: start;
+    margin: 10px 0 0 !important;
+  }
+
+  /* Original two-column presentation: uncropped video left, compact slides right. */
+  .legacy-card > .legacy-video {
+    grid-column: 1 !important;
+    width: 100%;
+    height: auto !important;
+    max-height: 520px;
+    object-fit: contain !important;
+    object-position: center;
+    align-self: start;
+    background: #17151c;
+  }
+
+  .legacy-card > .legacy-slideshow {
+    grid-column: 2 !important;
+    width: min(100%, 360px);
+    justify-self: end;
+    align-self: start;
+  }
+
+  .legacy-photo-stage {
+    aspect-ratio: 16 / 9 !important;
+    background: #fff;
+  }
+
+  .legacy-photo-stage img,
+  .legacy-photo-stage img:first-child {
+    object-fit: contain !important;
+    object-position: center;
+  }
+
+  @media (max-width: 760px) {
+    #research .research-gallery { grid-column: 1 !important; width: 100%; justify-self: stretch; }
+    .legacy-card > .legacy-video,
+    .legacy-card > .legacy-slideshow {
+      grid-column: 1 !important;
+      width: 100%;
+      justify-self: stretch;
+    }
+  }
+</style>
+<!-- codex-legacy-media-fix:end -->
+<!-- codex-row-slides-fix:start -->
+<style>
+  .transcript-download { margin-top: -6px; }
+
+  /* Compact right-hand research slideshow with fully visible images. */
+  #research .research-layout {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(260px, .82fr) !important;
+    align-items: stretch;
+  }
+  #research .research-gallery {
+    grid-column: 3 !important;
+    width: min(100%, 340px);
+    justify-self: end;
+  }
+  #research .research-photos {
+    min-height: 0 !important;
+    aspect-ratio: 4 / 5;
+    background: #fff;
+  }
+  #research .research-photos img {
+    object-fit: contain !important;
+    object-position: center;
+  }
+
+  /* Ice Skating Society photos shown one at a time without cropping. */
+  #volunteering .ice-skating-feature {
+    grid-template-columns: minmax(0, 1fr) minmax(300px, .9fr);
+  }
+  #volunteering .ice-gallery {
+    display: grid;
+    grid-template-columns: 1fr !important;
+    grid-template-rows: auto auto;
+    height: auto !important;
+    overflow: hidden;
+    border-radius: 20px;
+    background: #25212a;
+  }
+  #volunteering .ice-photo-stage {
+    position: relative;
+    aspect-ratio: 4 / 3;
+    background: #fff;
+  }
+  #volunteering .ice-photo-stage img,
+  #volunteering .ice-photo-stage img:first-child {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100% !important;
+    max-height: none;
+    object-fit: contain !important;
+    object-position: center;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+  }
+  #volunteering .ice-photo-stage img[hidden] { display: none; }
+  #volunteering .ice-controls {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 13px;
+    background: #25212a;
+  }
+  #volunteering .ice-controls button {
+    min-height: 42px;
+    padding: 0 13px;
+    border: 1px solid rgba(255,255,255,.72);
+    background: #eee7f5;
+    color: #292632;
+    font: 700 .78rem/1 ui-monospace, Consolas, monospace;
+    text-transform: uppercase;
+    cursor: pointer;
+  }
+  #volunteering .ice-controls button[data-ice-toggle] { background: #e7eee3; }
+
+  @media (max-width: 760px) {
+    #research .research-gallery { grid-column: 1 !important; width: 100%; justify-self: stretch; }
+    #research .research-layout,
+    #volunteering .ice-skating-feature { grid-template-columns: 1fr !important; }
+  }
+</style>
+<!-- codex-row-slides-fix:end -->
+</head><body>
+<header><nav aria-label="Main navigation"><a href="#about">About</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#research">Research</a><a href="#projects">Projects</a><a href="#awards">Awards</a><a href="#volunteering">Volunteering</a><a href="#personal">Personal</a></nav></header>
+<main>
+<section class="hero" id="about"><video class="about-video" autoplay onloadedmetadata="this.currentTime=2" onended="this.currentTime=2;this.play()" muted playsinline preload="auto" aria-hidden="true"><source src="assets/asset-001.mp4" type="video/mp4"></video><div class="intro"><h1>Samira Hejazi</h1><p>Hi and welcome to my personal website! I am a civil engineer trying to do meaningful work beyond just ambitions, imagination and keep learning along the way. I would be more than happy to have a chat anytime, about anything brain itching!</p><div class="links"><a href="https://www.linkedin.com/in/sammhej03/">LinkedIn</a></div></div></section>
+<section id="experience"><h2>Professional experience</h2><div class="grid experience-grid">
+<article><h3>Civil Engineer · Sedulous Co. for Building &amp; Construction</h3><p class="meta">Al Khobar · October 2025–present</p><ul><li>Prepare and review bills of quantities and cost estimates.</li><li>Interpret structural and architectural drawings.</li><li>Visit sites to review construction progress and compliance.</li></ul></article>
+<article><h3>Co-Founder · Mooni Solutions</h3><p class="meta">Al Khobar · March 2026–September 2026</p><ul><li>Co-founded a website and digital-solutions venture.</li><li>Used generative AI to streamline website creation and updates and coordinated with clients.</li></ul></article>
+
+<article><h3>Technical skills</h3><ul><li>SAP2000, Ftool, Robot, ETABS, AutoCAD, Revit, Excel, Julia and MATLAB.</li><li>English, Arabic and Russian (native); Chinese (elementary, HSK 2); Uzbek (Beginner).</li><li><a class="certificate-link" href="assets/asset-002.pdf" download="Samira_Hejazi_Chinese_Certificate.pdf">Download Chinese certificate (PDF)</a></li><li><a class="certificate-link" href="assets/asset-003.pdf" download="Samira_Hejazi_Uzbek_Certificate.pdf">Download Uzbek certificate (PDF)</a></li></ul></article>
+</div></section>
+<section id="education"><h2>Education</h2><div class="grid">
+<article><h3>MEng Civil Engineering · University of Nottingham</h3><p class="meta">September 2021–July 2025</p><p>First Class Honours. Ranked in the top 1% of the cohort.</p><p><a download="Samira_Hejazi_MEng_Diploma.pdf" href="assets/asset-004.pdf">Download diploma (PDF)</a></p>
+<p class="transcript-download"><a download="Samira_Hejazi_Academic_Transcript.pdf" href="assets/asset-005.pdf">Download transcript (PDF)</a></p>
+<h3 class="university-heading">Life at Nottingham</h3><p>I’ve always enjoyed life, embraced spontaneity and loved trying new things... which is exactly what led me to move to the UK on my own. Those four years at university were some of the happiest of my life. I loved becoming independent, discovering new sides of myself and seeing how much I grew each year. Beyond my degree, I met wonderful people and formed meaningful friendships that I genuinely cherish.</p></article>
+<div class="university-gallery" role="region" aria-label="University photo slideshow">
+<div class="university-photos"><img alt="Two graduates walking with a mortarboard and flowers" src="assets/asset-006.webp">
+<img alt="Two graduates stopping to look at a duck" hidden src="assets/asset-007.webp">
+<img alt="Group photo at the Faculty of Engineering" hidden src="assets/asset-008.webp">
+<img alt="Bound MEng thesis on bio-sourced lignin and bitumen" hidden src="assets/asset-009.webp">
+<img alt="Graduation cap decorated with flowers and a dedication" hidden src="assets/asset-010.webp">
+<img alt="Graduates holding framed certificates" hidden src="assets/asset-011.png">
+<img alt="Samira holding a framed certificate at graduation" hidden src="assets/asset-012.webp">
+<img alt="Samira posing with a framed certificate at graduation" hidden src="assets/asset-013.webp"></div>
+<div class="gallery-controls" hidden><button type="button" data-step="-1">Previous</button><button type="button" data-toggle>Pause</button><button type="button" data-step="1">Next</button></div>
+</div></div></section>
+<section id="research" class="research-section"><h2>Research &amp; publications</h2><div class="research-layout">
+<article class="research-card"><h3>Enhancing the Ageing Resistance and Durability of Bitumen Using Bio-sourced Lignin</h3><p class="meta">MEng research · 2024–2025</p><p>Tested two lignin types at 3% and 5% in 40/60 bitumen under unaged, RTFOT-aged and PAV-aged conditions. Used DSR testing, including MSCR, LAS and frequency sweeps, alongside FTIR characterisation.</p><p><a class="certificate-link" href="assets/asset-014.pdf" download="Samira_Hejazi_Dissertation.pdf">Download dissertation (PDF)</a></p></article>
+<article class="research-card"><h3>Publication</h3><ul><li>Comprehensive characterization of lignin-based bio-bitumen as a sustainable paving material. <em>Construction and Building Materials</em>.<br><a class="certificate-link" href="https://www.sciencedirect.com/science/article/pii/S0950061825046070?via%3Dihub" target="_blank" rel="noopener noreferrer">View publication</a></li><li>Incorporating bio-based lignin as a sustainable fine aggregate in asphalt mixtures: Comprehensive analysis of long-term performance. <em>Sustainable Materials and Technologies</em>.<br><a class="certificate-link" href="https://www.sciencedirect.com/science/article/pii/S2214993725005020?via%3Dihub" target="_blank" rel="noopener noreferrer">View publication</a></li></ul></article>
+<div class="research-gallery" role="region" aria-label="Bitumen research photo slideshow"><div class="research-photos"><img alt="Bitumen samples cooling in a laboratory refrigerator" src="assets/asset-015.png">
+<img alt="Prepared bitumen sample tins on a laboratory bench" hidden src="assets/asset-016.png">
+<img alt="Bitumen sample being weighed on a laboratory scale" hidden src="assets/asset-017.png">
+<img alt="Four bitumen samples being weighed" hidden src="assets/asset-018.png">
+<img alt="Labelled bitumen samples in glass vials" hidden src="assets/asset-019.png">
+<img alt="Dynamic shear rheometer used for bitumen testing" hidden src="assets/asset-020.png">
+<img alt="Base bitumen container in the laboratory" hidden src="assets/asset-021.png">
+<img alt="Lignin powder being added to bitumen" hidden src="assets/asset-022.png">
+<img alt="Bitumen and lignin being mixed under heat" hidden src="assets/asset-023.png">
+<img alt="FTIR instrument used for material characterisation" hidden src="assets/asset-024.png">
+<img alt="Bitumen sample trays after preparation" hidden src="assets/asset-025.png"></div><div class="research-controls" hidden><button type="button" data-research-step="-1">Previous</button><button type="button" data-research-toggle>Pause</button><button type="button" data-research-step="1">Next</button></div></div>
+</div></section>
+<section id="projects"><h2>Engineering projects</h2><div class="grid three">
+<article class="legacy-card"><h3>Legacy Stadium</h3><ul class="legacy-description"><li>Worked with a team to design a stadium using circular hollow steel sections and produce design calculations.</li><li>Received the Engineering &amp; Innovation Distinction Award sponsored by Caunton Engineering.</li></ul><a class="project-report-link legacy-report-link" href="assets/asset-026.pdf" download="Tennis Stadium Design.pdf">Download Tennis Stadium Design report (PDF)</a><video class="legacy-video" autoplay muted loop playsinline preload="metadata" aria-label="Legacy Tennis Stadium design walkthrough"><source src="assets/asset-027.mp4" type="video/mp4"></video><div class="legacy-slideshow" aria-label="Legacy Stadium render slideshow"><div class="legacy-photo-stage"><img class="active" src="assets/asset-028.jpg" alt="Exterior front view of the Legacy Tennis Stadium" loading="lazy"><img src="assets/asset-029.jpg" alt="Interior seating and centre-court view of the Legacy Tennis Stadium" loading="lazy"><img src="assets/asset-030.jpg" alt="Close view of the stadium roof truss system" loading="lazy"><img src="assets/asset-031.jpg" alt="Exterior structural framing and seating tiers" loading="lazy"><img src="assets/asset-032.jpg" alt="Blue wireframe structural model of the stadium" loading="lazy"><img src="assets/asset-033.jpg" alt="Rendered structural frame model of the stadium" loading="lazy"><img src="assets/asset-034.jpg" alt="Interior roof framing viewed from the stadium floor" loading="lazy"><img src="assets/asset-035.jpg" alt="Exterior stadium view with solar panels" loading="lazy"></div><div class="legacy-controls"><button type="button" data-legacy-step="-1">Previous</button><button type="button" data-legacy-toggle>Pause</button><button type="button" data-legacy-step="1">Next</button></div></div></article>
+<article class="structural-project">
+  <div class="structural-copy">
+    <h3>Civil &amp; Structural Steel Design</h3>
+    <ul>
+      <li>Led a team of six to design a student hall and sports hall.</li>
+      <li>Awarded Caunton Engineering Award: Joint Winner, Best Working Drawings (2023).</li>
+    </ul>
+  </div><div class="structural-slideshow" aria-label="Civil and structural design slideshow"><img src="assets/asset-036.jpg" alt="Structural steel model of the student and sports hall complex" loading="eager"><img src="assets/asset-037.jpg" alt="Portal-frame structural model" loading="lazy"><img src="assets/asset-038.jpg" alt="Portal-frame apex connection detail" loading="lazy"><img src="assets/asset-039.jpg" alt="Civil engineering site and drainage plan" loading="lazy"><img src="assets/asset-040.jpg" alt="Exterior structural model of the sports hall" loading="lazy"><img src="assets/asset-041.jpg" alt="Overall model of the student hall and sports hall development" loading="lazy"><img src="assets/asset-042.jpg" alt="Interior model of the sports hall" loading="lazy"><img src="assets/asset-043.jpg" alt="Interior model of a student room" loading="lazy"></div><div class="structural-controls"><button type="button" data-structural-step="-1">Previous</button><button type="button" data-structural-toggle>Pause</button><button type="button" data-structural-step="1">Next</button></div>
+</article><article class="velopark-project"><div class="velopark-copy"><h3>East Midlands Velopark</h3><p>Completed the detailed design of a new national-competition velodrome in Nottingham city centre, capable of seating 2,000 spectators. Considered all aspects of the project, from foundations and structural design through to cost.</p><a class="project-report-link" href="assets/asset-044.pdf" download="East Midlands Velopark Design.pdf">Download East Midlands Velopark Design report (PDF)</a></div><div class="velopark-slideshow" role="region" aria-label="East Midlands Velopark design slideshow"><img src="assets/asset-045.png" alt="Samira and her teammate presenting the East Midlands Velopark design" loading="lazy"><img src="assets/asset-046.png" alt="SAP2000 structural model for the East Midlands Velopark" loading="lazy"><img src="assets/asset-047.png" alt="Interior render of the East Midlands Velopark" loading="lazy"><img src="assets/asset-048.png" alt="Early concept sketch of the velodrome" loading="lazy"><img src="assets/asset-049.png" alt="Annotated structural system of the velodrome roof" loading="lazy"><img src="assets/asset-050.png" alt="Annotated internal and external velodrome structures" loading="lazy"><img src="assets/asset-051.png" alt="Annotated tubular truss and arch system" loading="lazy"><img src="assets/asset-052.png" alt="Three-dimensional model of the velodrome track and seating" loading="lazy"><img src="assets/asset-053.png" alt="SAP2000 analysis models of the velodrome structure" loading="lazy"><img src="assets/asset-054.png" alt="SAP2000 frame analysis of the velodrome roof" loading="lazy"></div><div class="velopark-controls"><button type="button" data-velopark-step="-1">Previous</button><button type="button" data-velopark-toggle>Pause</button><button type="button" data-velopark-step="1">Next</button></div></article>
+<article class="structural-concrete-project">
+  <div class="structural-concrete-copy">
+    <h3>Structural Concrete Design</h3>
+    <ul>
+      <li>Tested three reinforced-concrete beams under four-point bending to study tension, compression and shear failure.</li>
+      <li>Compared Eurocode 2 design and theoretical predictions with experimental load-deflection and moment-curvature results.</li>
+      <li>Documented the laboratory setup, instrumentation, material behaviour and observed failure modes, then analysed differences between predicted and measured performance.</li>
+    </ul>
+    <a class="project-report-link" href="assets/asset-055.pdf" download="Reinforced Concrete Beams Testing Laboratory 2023-2024.pdf">Download Reinforced Concrete Beams Testing Laboratory report (PDF)</a>
+  </div>
+  <div class="structural-concrete-media">
+    <div class="structural-concrete-slideshow" role="region" aria-label="Structural concrete beam testing slideshow">
+      <img src="assets/asset-056.png" alt="Shear-failure reinforced concrete beam under four-point bending" loading="lazy">
+      <img src="assets/asset-057.png" alt="Crack measurements recorded on a reinforced concrete beam" loading="lazy">
+      <img src="assets/asset-058.png" alt="Tension-failure reinforced concrete beam test" loading="lazy">
+      <img src="assets/asset-059.png" alt="Compression-failure reinforced concrete beam test" loading="lazy">
+      <img src="assets/asset-060.png" alt="Structural concrete laboratory project team" loading="lazy">
+    </div>
+    <div class="structural-concrete-controls"><button type="button" data-structural-concrete-step="-1">Previous</button><button type="button" data-structural-concrete-toggle>Pause</button><button type="button" data-structural-concrete-step="1">Next</button></div>
+  </div>
+</article>
+<article class="hydraulics-project">
+  <div class="hydraulics-copy">
+    <h3>Hydraulics &amp; Water Infrastructure</h3>
+    <ul>
+      <li>Designed a surface water channel, box culvert and combined sewer network.</li>
+      <li>Modelled a water distribution network for approximately 68 households.</li>
+    </ul>
+  </div>
+  <div class="hydraulics-reports" aria-label="Hydraulics project reports">
+    <a class="hydraulics-report-link" href="assets/asset-061.pdf" download="Water Supply Design.pdf"><span>PDF report</span><strong>Water Supply Design</strong><small>Download PDF</small></a>
+    <a class="hydraulics-report-link" href="assets/asset-062.pdf" download="Urban Drainage Design.pdf"><span>PDF report</span><strong>Urban Drainage Design</strong><small>Download PDF</small></a>
+  </div>
+</article>
+</div></section>
+<section id="awards"><h2>Awards &amp; Recognition</h2><div class="awards-list">
+  <article class="award-card">
+    <div class="award-copy"><p class="award-year">2025</p><h3>Institution of Civil Engineers (ICE) Student Prize</h3><p>Awarded to the undergraduate student judged to have performed best across the final two years of the course.</p><a href="assets/asset-063.pdf" download="ICE Student Prize 2025.pdf">Download certificate (PDF)</a></div>
+    <img src="assets/asset-064.png" alt="ICE Student Prize 2025 certificate" loading="lazy">
+  </article>
+  <article class="award-card">
+    <div class="award-copy"><p class="award-year">2024</p><h3>Engineering &amp; Innovation Distinction Award</h3><p>Awarded for outstanding steel design in the Advanced Structural Design group project, sponsored by Caunton Engineering.</p><a href="assets/asset-065.pdf" download="Engineering and Innovation Distinction Award.pdf">Download certificate (PDF)</a></div>
+    <img src="assets/asset-066.png" alt="Engineering and Innovation Distinction Award certificate" loading="lazy">
+  </article>
+  <article class="award-card concrete-award-card">
+  <div class="award-copy"><p class="award-year">2024</p><h3>ICE East Midlands High Early Strength Concrete Competition Winner</h3><ul class="award-details"><li>Our team’s concrete mix achieved an average one-day compressive strength of 28 MPa.</li><li>Gained hands-on experience preparing concrete mixtures and producing cube specimens for testing.</li><li>Developed practical experience with compression, flexural-strength and slump testing.</li></ul></div>
+  <div class="concrete-award-media">
+    <div class="concrete-award-slideshow" role="region" aria-label="High Early Strength Concrete Competition slideshow">
+      <img src="assets/asset-067.png" alt="The winning High Early Strength Concrete Competition team" loading="lazy">
+      <img src="assets/asset-068.png" alt="The team presenting its concrete mix proposal" loading="lazy">
+      <img src="assets/asset-069.png" alt="The team preparing concrete cube specimens in the laboratory" loading="lazy">
+      <img src="assets/asset-070.png" alt="The team mixing concrete in the laboratory" loading="lazy">
+    </div>
+    <div class="concrete-award-controls"><button type="button" data-concrete-award-step="-1">Previous</button><button type="button" data-concrete-award-toggle>Pause</button><button type="button" data-concrete-award-step="1">Next</button></div>
+  </div>
+</article>
+  <article class="award-card">
+    <div class="award-copy"><p class="award-year">2023</p><h3>Caunton Engineering Award</h3><p>Joint Winner, Best Working Drawings, for the Year 2 Group Design Project.</p><a href="assets/asset-071.pdf" download="Caunton Engineering Best Working Drawings Award.pdf">Download certificate (PDF)</a></div>
+    <img src="assets/asset-072.png" alt="Caunton Engineering Best Working Drawings award certificate" loading="lazy">
+  </article>
+  <article class="award-card">
+    <div class="award-copy"><p class="award-year">2022</p><h3>Model-scale Bridge Design &amp; Construction Student Prize</h3><p>Joint winner of the University of Nottingham Department of Civil Engineering group project competition.</p></div>
+    <img src="assets/asset-073.png" alt="Model-scale bridge design and construction Student Prize certificate" loading="lazy">
+  </article>
+  <article class="award-card emerging-award">
+    <div class="award-copy"><p class="award-year">2025</p><h3>ICE Emerging Engineers Award</h3><p>First Place and Regional Winner, ICE East Midlands, for research on sustainable lignin-modified bitumen.</p><a href="assets/asset-074.pdf" download="ICE Emerging Engineers Award 2025.pdf">Download certificate (PDF)</a></div>
+    <img src="assets/asset-075.png" alt="ICE East Midlands Emerging Engineers Award 2025 certificate" loading="lazy">
+  </article>
+</div></section>
+<section id="volunteering"><h2>Volunteering</h2><div class="grid"><article class="ice-skating-feature">
+  <div class="feature-copy"><h3>Publicity Officer · Ice Skating Society</h3><p class="meta">University of Nottingham · Two years</p><p>I had plenty of practice persuading people that voluntarily spending time in a freezing rink was a good idea.</p></div>
+  <div class="feature-gallery ice-gallery" role="region" aria-label="Ice Skating Society photo slideshow">
+  <div class="ice-photo-stage">
+    <img src="assets/asset-076.png" alt="Ice Skating Society group on the rink" loading="lazy">
+    <img src="assets/asset-077.png" alt="Samira ice skating with a friend" loading="lazy" hidden>
+    <img src="assets/asset-078.png" alt="Ice Skating Society group at the National Ice Centre" loading="lazy" hidden>
+  </div>
+  <div class="ice-controls">
+    <button type="button" data-ice-step="-1">Previous</button>
+    <button type="button" data-ice-toggle>Pause</button>
+    <button type="button" data-ice-step="1">Next</button>
+  </div>
+</div>
+</article></div></section>
+<section id="personal"><h2>Personal</h2><div class="personal-features">
+  <article class="personal-feature memorial-feature">
+    <div class="feature-copy"><h3>In Memory of My Dad</h3>
+      <p>I recently lost my father at only 51 years of age, and with him, I lost one of the greatest examples of kindness, humility and strength I have ever known.</p>
+      <p>He was a civil engineer. But beyond the title, he was a man who treated everyone with respect. Whether they were engineers, workers, subcontractors or anyone else he met, he made people feel seen, valued and respected.</p>
+      <p>He went out of his way to help anyone in need, even if it meant giving his last penny. He supported my cousins’ education, fostered children, and taught us to be gentle with every living thing—he would even get upset if we stepped on an ant or picked a flower because, as he said, they had “spirits.” I could go on and on about how great he was…</p>
+    </div>
+    <div class="feature-gallery memorial-gallery" aria-label="Photos in memory of my father">
+      <img src="assets/asset-079.png" alt="Samira with her father" loading="lazy">
+      <img src="assets/asset-080.png" alt="My father’s engineering degrees and graduation photograph" loading="lazy">
+    </div>
+  </article>
+  <article class="personal-feature hobbies-feature">
+    <div class="feature-copy"><h3>Hobbies</h3>
+      <p>Padel Level B. I have also trained in freestyle ice skating for more than 10 years and enjoy football, basketball, rock climbing, hiking, tennis, badminton, singing, gymnastics and many other activities. I also enjoy video editing and run YouTube and Instagram channels where I showcase my videography. I am naturally curious and love learning new skills, challenging myself and becoming capable in as many areas as I can.</p>
+    </div>
+    <div class="feature-gallery hobbies-gallery" aria-label="Padel and sports photos">
+      <img src="assets/asset-081.png" alt="Padel racket and ball" loading="lazy">
+      <img src="assets/asset-082.png" alt="Samira playing padel with a friend" loading="lazy">
+      <img src="assets/asset-083.png" alt="Samira after winning a padel social competition" loading="lazy">
+    </div>
+  </article>
+</div></section>
+</main><footer><a href="#about">Back to top</a></footer><script>
+const gallery = document.querySelector('.university-gallery');
+const photos = [...gallery.querySelectorAll('img')];
+const controls = gallery.querySelector('.gallery-controls');
+const toggle = gallery.querySelector('[data-toggle]');
+let current = 0;
+let timer;
+function show(index) {
+  current = (index + photos.length) % photos.length;
+  photos.forEach((photo, position) => { photo.hidden = position !== current; });
+}
+function setPlaying(playing) {
+  clearInterval(timer);
+  timer = playing ? setInterval(() => show(current + 1), 2500) : undefined;
+  toggle.textContent = playing ? 'Pause' : 'Play';
+}
+if (photos.length) {
+
+  show(0);
+}
+if (photos.length > 1) {
+  controls.hidden = false;
+  setPlaying(!matchMedia('(prefers-reduced-motion: reduce)').matches);
+  toggle.addEventListener('click', () => setPlaying(timer === undefined));
+  controls.querySelectorAll('[data-step]').forEach(button => {
+    button.addEventListener('click', () => {
+      setPlaying(false);
+      show(current + Number(button.dataset.step));
+    });
+  });
+}
+
+const researchGallery = document.querySelector('.research-gallery');
+if (researchGallery) {
+  const researchPhotos = [...researchGallery.querySelectorAll('img')];
+  const researchControls = researchGallery.querySelector('.research-controls');
+  const researchToggle = researchGallery.querySelector('[data-research-toggle]');
+  let researchCurrent = 0;
+  let researchTimer;
+  const showResearchPhoto = index => {
+    researchCurrent = (index + researchPhotos.length) % researchPhotos.length;
+    researchPhotos.forEach((photo, position) => { photo.hidden = position !== researchCurrent; });
+  };
+  const setResearchPlaying = playing => {
+    clearInterval(researchTimer);
+    researchTimer = playing ? setInterval(() => showResearchPhoto(researchCurrent + 1), 2500) : undefined;
+    researchToggle.textContent = playing ? 'Pause' : 'Play';
+  };
+  showResearchPhoto(0);
+  if (researchPhotos.length > 1) {
+    researchControls.hidden = false;
+    setResearchPlaying(!matchMedia('(prefers-reduced-motion: reduce)').matches);
+    researchToggle.addEventListener('click', () => setResearchPlaying(researchTimer === undefined));
+    researchControls.querySelectorAll('[data-research-step]').forEach(button => {
+      button.addEventListener('click', () => {
+        setResearchPlaying(false);
+        showResearchPhoto(researchCurrent + Number(button.dataset.researchStep));
+      });
+    });
+  }
+}
+
+const legacySlideshow = document.querySelector('.legacy-slideshow');
+if (legacySlideshow) {
+  const legacyPhotos = [...legacySlideshow.querySelectorAll('.legacy-photo-stage img')];
+  const legacyToggle = legacySlideshow.querySelector('[data-legacy-toggle]');
+  let legacyCurrent = 0;
+  let legacyTimer;
+  const showLegacyPhoto = index => {
+    legacyCurrent = (index + legacyPhotos.length) % legacyPhotos.length;
+    legacyPhotos.forEach((photo, position) => {
+      photo.classList.toggle('active', position === legacyCurrent);
+      photo.setAttribute('aria-hidden', position === legacyCurrent ? 'false' : 'true');
+    });
+  };
+  const setLegacyPlaying = playing => {
+    clearInterval(legacyTimer);
+    legacyTimer = playing ? setInterval(() => showLegacyPhoto(legacyCurrent + 1), 2800) : undefined;
+    legacyToggle.textContent = playing ? 'Pause' : 'Play';
+  };
+  showLegacyPhoto(0);
+  setLegacyPlaying(!matchMedia('(prefers-reduced-motion: reduce)').matches);
+  legacyToggle.addEventListener('click', () => setLegacyPlaying(legacyTimer === undefined));
+  legacySlideshow.querySelectorAll('[data-legacy-step]').forEach(button => {
+    button.addEventListener('click', () => {
+      setLegacyPlaying(false);
+      showLegacyPhoto(legacyCurrent + Number(button.dataset.legacyStep));
+    });
+  });
+}
+
+const structuralSlideshow = document.querySelector('.structural-slideshow');
+if (structuralSlideshow) {
+  structuralSlideshow.classList.add('js-controlled');
+  const structuralPhotos = [...structuralSlideshow.querySelectorAll('img')];
+  const structuralControls = structuralSlideshow.parentElement.querySelector('.structural-controls');
+  const structuralToggle = structuralControls.querySelector('[data-structural-toggle]');
+  let structuralCurrent = 0;
+  let structuralTimer;
+  const showStructuralPhoto = index => {
+    structuralCurrent = (index + structuralPhotos.length) % structuralPhotos.length;
+    structuralPhotos.forEach((photo, position) => photo.classList.toggle('active', position === structuralCurrent));
+  };
+  const setStructuralPlaying = playing => {
+    clearInterval(structuralTimer);
+    structuralTimer = playing ? setInterval(() => showStructuralPhoto(structuralCurrent + 1), 3000) : undefined;
+    structuralToggle.textContent = playing ? 'Pause' : 'Play';
+  };
+  showStructuralPhoto(0);
+  setStructuralPlaying(!matchMedia('(prefers-reduced-motion: reduce)').matches);
+  structuralToggle.addEventListener('click', () => setStructuralPlaying(structuralTimer === undefined));
+  structuralControls.querySelectorAll('[data-structural-step]').forEach(button => {
+    button.addEventListener('click', () => {
+      setStructuralPlaying(false);
+      showStructuralPhoto(structuralCurrent + Number(button.dataset.structuralStep));
+    });
+  });
+}
+
+const veloparkSlideshow = document.querySelector('.velopark-slideshow');
+if (veloparkSlideshow) {
+  const veloparkPhotos = [...veloparkSlideshow.querySelectorAll('img')];
+  const veloparkControls = veloparkSlideshow.parentElement.querySelector('.velopark-controls');
+  const veloparkToggle = veloparkControls.querySelector('[data-velopark-toggle]');
+  let veloparkCurrent = 0;
+  let veloparkTimer;
+  const showVeloparkPhoto = index => {
+    veloparkCurrent = (index + veloparkPhotos.length) % veloparkPhotos.length;
+    veloparkPhotos.forEach((photo, position) => photo.classList.toggle('active', position === veloparkCurrent));
+  };
+  const setVeloparkPlaying = playing => {
+    clearInterval(veloparkTimer);
+    veloparkTimer = null;
+    veloparkToggle.textContent = playing ? 'Pause' : 'Play';
+    veloparkToggle.setAttribute('aria-pressed', String(!playing));
+    if (playing) veloparkTimer = setInterval(() => showVeloparkPhoto(veloparkCurrent + 1), 3000);
+  };
+  veloparkControls.querySelectorAll('[data-velopark-step]').forEach(button => {
+    button.addEventListener('click', () => {
+      setVeloparkPlaying(false);
+      showVeloparkPhoto(veloparkCurrent + Number(button.dataset.veloparkStep));
+    });
+  });
+  veloparkToggle.addEventListener('click', () => setVeloparkPlaying(!veloparkTimer));
+  showVeloparkPhoto(0);
+  setVeloparkPlaying(true);
+}
+
+const concreteAwardSlideshow = document.querySelector('.concrete-award-slideshow');
+if (concreteAwardSlideshow) {
+  const concreteAwardPhotos = [...concreteAwardSlideshow.querySelectorAll('img')];
+  const concreteAwardControls = concreteAwardSlideshow.parentElement.querySelector('.concrete-award-controls');
+  const concreteAwardToggle = concreteAwardControls.querySelector('[data-concrete-award-toggle]');
+  let concreteAwardCurrent = 0;
+  let concreteAwardTimer;
+  const showConcreteAwardPhoto = index => {
+    concreteAwardCurrent = (index + concreteAwardPhotos.length) % concreteAwardPhotos.length;
+    concreteAwardPhotos.forEach((photo, position) => photo.classList.toggle('active', position === concreteAwardCurrent));
+  };
+  const setConcreteAwardPlaying = playing => {
+    clearInterval(concreteAwardTimer);
+    concreteAwardTimer = playing ? setInterval(() => showConcreteAwardPhoto(concreteAwardCurrent + 1), 3000) : undefined;
+    concreteAwardToggle.textContent = playing ? 'Pause' : 'Play';
+  };
+  showConcreteAwardPhoto(0);
+  setConcreteAwardPlaying(!matchMedia('(prefers-reduced-motion: reduce)').matches);
+  concreteAwardToggle.addEventListener('click', () => setConcreteAwardPlaying(concreteAwardTimer === undefined));
+  concreteAwardControls.querySelectorAll('[data-concrete-award-step]').forEach(button => {
+    button.addEventListener('click', () => {
+      setConcreteAwardPlaying(false);
+      showConcreteAwardPhoto(concreteAwardCurrent + Number(button.dataset.concreteAwardStep));
+    });
+  });
+}
+
+const structuralConcreteSlideshow = document.querySelector('.structural-concrete-slideshow');
+if (structuralConcreteSlideshow) {
+  const structuralConcretePhotos = [...structuralConcreteSlideshow.querySelectorAll('img')];
+  const structuralConcreteControls = structuralConcreteSlideshow.parentElement.querySelector('.structural-concrete-controls');
+  const structuralConcreteToggle = structuralConcreteControls.querySelector('[data-structural-concrete-toggle]');
+  let structuralConcreteCurrent = 0;
+  let structuralConcreteTimer;
+  const showStructuralConcretePhoto = index => {
+    structuralConcreteCurrent = (index + structuralConcretePhotos.length) % structuralConcretePhotos.length;
+    structuralConcretePhotos.forEach((photo, position) => photo.classList.toggle('active', position === structuralConcreteCurrent));
+  };
+  const setStructuralConcretePlaying = playing => {
+    clearInterval(structuralConcreteTimer);
+    structuralConcreteTimer = playing ? setInterval(() => showStructuralConcretePhoto(structuralConcreteCurrent + 1), 3000) : undefined;
+    structuralConcreteToggle.textContent = playing ? 'Pause' : 'Play';
+  };
+  showStructuralConcretePhoto(0);
+  setStructuralConcretePlaying(!matchMedia('(prefers-reduced-motion: reduce)').matches);
+  structuralConcreteToggle.addEventListener('click', () => setStructuralConcretePlaying(structuralConcreteTimer === undefined));
+  structuralConcreteControls.querySelectorAll('[data-structural-concrete-step]').forEach(button => {
+    button.addEventListener('click', () => {
+      setStructuralConcretePlaying(false);
+      showStructuralConcretePhoto(structuralConcreteCurrent + Number(button.dataset.structuralConcreteStep));
+    });
+  });
+}
+</script><!-- codex-ice-slideshow:start -->
+<script>
+(() => {
+  const gallery = document.querySelector('.ice-gallery');
+  if (!gallery) return;
+  const photos = [...gallery.querySelectorAll('.ice-photo-stage img')];
+  const toggle = gallery.querySelector('[data-ice-toggle]');
+  let current = 0;
+  let timer;
+
+  const show = index => {
+    current = (index + photos.length) % photos.length;
+    photos.forEach((photo, position) => {
+      photo.hidden = position !== current;
+    });
+  };
+  const play = () => {
+    clearInterval(timer);
+    timer = setInterval(() => show(current + 1), 4500);
+    toggle.textContent = 'Pause';
+  };
+  const pause = () => {
+    clearInterval(timer);
+    timer = null;
+    toggle.textContent = 'Play';
+  };
+
+  gallery.addEventListener('click', event => {
+    const step = event.target.closest('[data-ice-step]');
+    if (step) {
+      show(current + Number(step.dataset.iceStep));
+      if (timer) play();
+      return;
+    }
+    if (event.target.closest('[data-ice-toggle]')) {
+      timer ? pause() : play();
+    }
+  });
+
+  show(0);
+  play();
+})();
+</script>
+<!-- codex-ice-slideshow:end -->
+</body></html>
+
